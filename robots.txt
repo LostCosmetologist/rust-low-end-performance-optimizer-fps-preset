@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lostcosmetologist.github.io/rust-low-end-performance-optimizer-fps-preset/sitemap.xml
